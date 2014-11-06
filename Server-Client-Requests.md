@@ -5,4 +5,6 @@ Der Server antwortet immer mit dem HTTP-Code 200 OK und einem JSON payload, wenn
 ## `/canteen`
 Informationen zu Mensen
 ### `/canteen/nearest`
+Status: Implemented, offline.
+
 Die Mensen, die der übergebenen Position am nächsten sind. Dabei werden maximal X Ergebnisse zurückgeliefert, wobei X derzeit vom Server bestimmt wird. Die Position wird per HTTP-Query-string über die Variablen "lat" und "lng" übergeben, also z.B. `canteen/nearest?lat=52.284364&lng=8.022781`
