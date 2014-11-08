@@ -1,0 +1,3 @@
+### UserMessage in JSON Response
+Wir sollten irgendwie etwas einbauen, sodass wir per Server zur Not Nachrichten an die App schicken können, die dem User angezeigt werden. Man könnte vereinbaren, dass man ein Feld "userMessage" im Falle eines Fehlers immer dem Nutzer anzeigt (z.B. im Stil "Server meldet: ..."). 
+Das könnte sinnvoll sein für API-Versionen, die eingestellt werden. Also wenn jemand ewig seine App nicht updated aber wir eine API-Version aus Gründen abschaffen müssen, könnten wir dann dort beim zugreifen auf die entsprechende Version immer eine userMessage "API-Version not supported anymore! Please update your App!" zurückgeben. 
