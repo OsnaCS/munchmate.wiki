@@ -17,4 +17,4 @@ Die Mensen, die der übergebenen Position am nächsten sind. Dabei werden maxima
 ### `/canteen/id/:id`
 Status: Implemented, offline
 
-Liefert genau eine Mensa mit der ID `id`. Optional kann auch die Distanz zur aktuellen Position auf dem Server berechnet werden (nicht auf dem Client berechnen!). Dazu müssen einfach nur die Werte für lat und lng wie bei `/nearest` übergeben werden. Beispiel Request: `/canteen/id/3?lat=52.152&lng=7.1337`
+Liefert genau eine Mensa mit der ID `id`. Optional kann auch die Distanz zur aktuellen Position auf dem Server berechnet werden (nicht auf dem Client berechnen!). Dazu müssen einfach nur die Werte für lat und lng wie bei `/nearest` übergeben werden. Beispiel Request: `/canteen/id/3?lat=52.152&lng=7.1337`. Wenn lat und lng nicht (oder falsch) übergeben werden, ist `"distance"=-1`. 
