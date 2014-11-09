@@ -11,3 +11,11 @@ Im Folgenden sind alle Entitäten aus der Datenbank aufgelistet. Das dient zur O
 ### 'city'
 * `id` -> 32 bit int; Unique-Key
 * `name` -> string, z.B. "Osnabrück"
+
+### 'device'
+* `id` -> INT (11) PRIMARY AUTO_INCREMENT
+* `device_id` -> BINARY(64) UNIQUE
+* `os` -> ENUM('ANDROID', 'iOS')
+* `active` -> BOOLEAN
+* `created_at` -> DATETIME
+* `updated_at` -> TIMESTAMP INDEX
