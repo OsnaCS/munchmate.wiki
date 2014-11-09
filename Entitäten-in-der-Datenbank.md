@@ -13,9 +13,9 @@ Im Folgenden sind alle Entitäten aus der Datenbank aufgelistet. Das dient zur O
 * `name` -> string, z.B. "Osnabrück"
 
 ### 'device'
-* `id` -> INT (11) PRIMARY AUTO_INCREMENT
-* `device_id` -> BINARY(64) UNIQUE
-* `os` -> ENUM('ANDROID', 'iOS')
-* `active` -> BOOLEAN
-* `created_at` -> DATETIME
-* `updated_at` -> TIMESTAMP INDEX
+* `id` -> int(11) PRIMARY AUTO_INCREMENT
+* `device_id` -> binary(64) UNIQUE
+* `os` -> enum('ANDROID', 'iOS')
+* `active` -> boolean
+* `created_at` -> datetime
+* `updated_at` -> timestamp INDEX
